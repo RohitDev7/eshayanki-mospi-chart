@@ -1,0 +1,39 @@
+{
+  "name": "mospi-viz-designer",
+  "version": "6.0.0",
+  "private": true,
+  "homepage": ".",
+  "dependencies": {
+    "echarts": "5.6.0",
+    "echarts-gl": "2.0.9",
+    "react": "18.3.1",
+    "react-dom": "18.3.1",
+    "react-scripts": "5.0.1",
+    "xlsx": "0.18.5"
+  },
+  "scripts": {
+    "start": "react-scripts start",
+    "build": "react-scripts build",
+    "build:engine": "esbuild src/engine/standalone.js --bundle --minify --format=iife --define:process.env.NODE_ENV=\\\"production\\\" --outfile=public/engine/mospi-engine.iife.js"
+  },
+  "eslintConfig": {
+    "extends": [
+      "react-app"
+    ]
+  },
+  "browserslist": {
+    "production": [
+      ">0.2%",
+      "not dead",
+      "not op_mini all"
+    ],
+    "development": [
+      "last 1 chrome version",
+      "last 1 firefox version",
+      "last 1 safari version"
+    ]
+  },
+  "devDependencies": {
+    "esbuild": "0.28.2"
+  }
+}
